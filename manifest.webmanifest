@@ -1,0 +1,14 @@
+{
+  "name": "Gleam",
+  "short_name": "Gleam",
+  "description": "Share what you are into. A concept by Bright Dev Studio.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d0a1a",
+  "theme_color": "#6a2cff",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
